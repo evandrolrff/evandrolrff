@@ -2,8 +2,6 @@
 
 - 🎓 M.Sc. in Computer Science.
 
-- 🖥️ I’m currently working on **a simulator project SIS-ASTROS GMF**.
-
 - 📫 How to reach me **evandrolrff@gmail.com**.
 
 <h3 align="left">Connect with me:</h3>
